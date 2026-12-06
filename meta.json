@@ -66,10 +66,10 @@
         "sriHash": "sha256-k6ZwDW2yG3icZQFzBRimB31rgW86S+ijutvPRLb0LzY="
     },
     "wasm32-wasi-ghc-gmp": {
-        "ghcSubdir": "ghc-10.1.20260729-wasm32-wasi",
-        "mirrorUrl": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp.tar.xz",
-        "originalUrl": "https://gitlab.haskell.org/api/v4/projects/1/jobs/2600088/artifacts/ghc-x86_64-linux-alpine3_23-wasm-cross_wasm32-wasi-release+host_fully_static+text_simdutf.tar.xz",
-        "sriHash": "sha256-W+DoO8ccc5PYGH3qtV+whelMldH2zBqGFP3q6YTx790="
+        "ghcSubdir": "ghc-10.1.20261130-wasm32-wasi",
+        "mirrorUrl": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp.tar.xz",
+        "originalUrl": "https://gitlab.haskell.org/api/v4/projects/1/jobs/2733758/artifacts/ghc-x86_64-linux-alpine3_23-wasm-cross_wasm32-wasi-release+host_fully_static+text_simdutf.tar.xz",
+        "sriHash": "sha256-4Fp9rHdQA/N2vNQLNNxXGRiud6Mf/QlAlXRdRFRiQ7M="
     },
     "wasm32-wasi-ghc-gmp-aarch64-darwin-10.0": {
         "ghcSubdir": "ghc-10.0.0.20261205-wasm32-wasi",
@@ -144,15 +144,15 @@
         "sriHash": "sha256-HxhzsJs3CRMw0I9A9IfQxTRTlOnJjwovymQ3U7TYRRI="
     },
     "wasm32-wasi-ghc-native": {
-        "ghcSubdir": "ghc-10.1.20260729-wasm32-wasi",
-        "mirrorUrl": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-native.tar.xz",
-        "originalUrl": "https://gitlab.haskell.org/api/v4/projects/1/jobs/2600089/artifacts/ghc-x86_64-linux-alpine3_23-wasm-int_native-cross_wasm32-wasi-release+host_fully_static+text_simdutf.tar.xz",
-        "sriHash": "sha256-TI+ytyUy8lulga2Z8jTLali3YtBuNFqTJyTCoBrBnkk="
+        "ghcSubdir": "ghc-10.1.20261130-wasm32-wasi",
+        "mirrorUrl": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-native.tar.xz",
+        "originalUrl": "https://gitlab.haskell.org/api/v4/projects/1/jobs/2733759/artifacts/ghc-x86_64-linux-alpine3_23-wasm-int_native-cross_wasm32-wasi-release+host_fully_static+text_simdutf.tar.xz",
+        "sriHash": "sha256-VKOTjkP2kFKZ7TgmVk5gVG2bLoBc0e0KJSwjmvEB3Uk="
     },
     "wasm32-wasi-ghc-unreg": {
-        "ghcSubdir": "ghc-10.1.20260729-wasm32-wasi",
-        "mirrorUrl": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-unreg.tar.xz",
-        "originalUrl": "https://gitlab.haskell.org/api/v4/projects/1/jobs/2600090/artifacts/ghc-x86_64-linux-alpine3_23-wasm-unreg-cross_wasm32-wasi-release+host_fully_static+text_simdutf.tar.xz",
-        "sriHash": "sha256-ROwLK7MCBRi3zhzCife/KlceEPWJiBksFpILROfI6IE="
+        "ghcSubdir": "ghc-10.1.20261130-wasm32-wasi",
+        "mirrorUrl": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-unreg.tar.xz",
+        "originalUrl": "https://gitlab.haskell.org/api/v4/projects/1/jobs/2733760/artifacts/ghc-x86_64-linux-alpine3_23-wasm-unreg-cross_wasm32-wasi-release+host_fully_static+text_simdutf.tar.xz",
+        "sriHash": "sha256-Icm9KMuH6dZWt8QGQpfM02s5X4LzdorYHoP55KHaOf8="
     }
 }
