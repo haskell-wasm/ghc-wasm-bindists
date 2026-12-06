@@ -45,6 +45,10 @@ main = do
 
 type Url = Text -- such typesafe much wow
 
+withUserAgent :: HTTP.Request -> HTTP.Request
+withUserAgent req =
+  req {HTTP.requestHeaders = ("User-Agent", "ghc-wasm-bindists") : HTTP.requestHeaders req}
+
 data StoredBindist = StoredBindist
   { mirrorUrl :: Url,
     originalUrl :: Url,
@@ -115,7 +119,7 @@ download ::
   IO (FilePath, ByteString, Maybe Text)
 download mgr dlArgs url dir basename = runConduitRes do
   req <- HTTP.parseUrlThrow (toString url)
-  res <- lift $ HTTP.http req mgr
+  res <- lift $ HTTP.http (withUserAgent req) mgr
   (ext, (sha256, ghcSubdir)) <-
     HTTP.responseBody res .| (fuseBoth preprocess . getZipSink) do
       ZipSink $ sinkFile initialFile
@@ -233,9 +237,7 @@ getLatestBindistURL mgr = \case
   where
     fetch url qs = do
       req <- HTTP.setQueryString qs <$> HTTP.parseUrlThrow url
-      let ua = ("User-Agent", "ghc-wasm-bindists")
-      req <- pure $ req {HTTP.requestHeaders = ua : HTTP.requestHeaders req}
-      HTTP.responseBody <$> HTTP.httpLbs req mgr
+      HTTP.responseBody <$> HTTP.httpLbs (withUserAgent req) mgr
 
     qv = Just . encodeUtf8
 
